@@ -1,0 +1,6 @@
+rootProject.name = 'news-management-spring'
+include 'module-main'
+include 'module-web'
+include 'module-service'
+include 'module-repository'
+
